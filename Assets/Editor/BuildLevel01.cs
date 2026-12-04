@@ -17,7 +17,7 @@ using OooAdventure;
 
 public static class BuildLevel01
 {
-    const string ScenePath = "Assets/Scenes/Level01_FrozenForest.unity";
+    const string ScenePath = "Assets/Scenes/Chapter01/Level01_FrozenForest.unity";
     const string Status = "Library/Level01Build.status.txt";
     static Material spriteMaterial;
     static Dictionary<string, Sprite> seasons, ui;
@@ -61,7 +61,8 @@ public static class BuildLevel01
             var eyeAnimator = EnemyAnimator("Flying eye");
             var guardianAnimator = EnemyAnimator("Guardian");
             var projectile = ProjectilePrefab();
-            var shard = PickupPrefab("ClockShard", WorldPickup.Kind.ClockShard, ui["14"]);
+            var gearSprite = AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Art/Chapter01/Items/CopperGear.png");
+            var shard = PickupPrefab("ClockShard", WorldPickup.Kind.ClockShard, gearSprite);
             var heart = PickupPrefab("WarmPotion", WorldPickup.Kind.Healing, seasons["7_8"]);
             var finn = FinnPrefab(finnFrames[0], finnAnimator, noFriction);
             var mushroom = EnemyPrefab("FrostMushroom", EnemyController.Kind.Mushroom, mushroomAnimator, noFriction);
@@ -111,10 +112,10 @@ public static class BuildLevel01
             Spawn(goblin, new Vector2(32, .05f)).GetComponent<EnemyController>().patrolRange = 1.5f;
             Spawn(mushroom, new Vector2(60, .05f)); Spawn(eye, new Vector2(67, 3.5f));
             Spawn(goblin, new Vector2(90, .05f)).GetComponent<EnemyController>().patrolRange = 1.5f;
-            Spawn(guardian, new Vector2(99, .05f));
+            Spawn(shard, new Vector2(99, .9f)).name = "Clock Gear 3";
             Sign(5, "Jake: Ooo đang bị đóng băng! Tìm 3 bánh răng để sửa cổng thời gian.\nNhấn SPACE để nhảy và ENTER để đánh kiếm.");
             Sign(23, "Jake: Đường phía trước đã gãy. Nhảy qua các bệ băng; chạm nước lạnh sẽ mất mạng.");
-            Sign(91, "Jake: Kẻ giữ cổng đang giữ bánh răng cuối.\nNé đạn của hắn rồi áp sát, đánh kiếm!");
+            Sign(91, "Jake: Bánh răng cuối ở ngay phía trước. Nhặt đủ ba bánh răng rồi nhấn E ở cổng thời gian.");
             foreach (var pit in new[] { new Vector2(25, 29), new Vector2(47, 51), new Vector2(75, 80) }) Hazard(pit.x, pit.y);
             var portalSprite = CropSprite("Assets/Art/Chapter02/Source/Sci-Fi Platformer Tileset [16x16][FREE] - RottingPixels/Sci-Fi Platformer Tileset [16x16][FREE] - RottingPixels/sci-fi-tileset.png", "TimePortal", new Rect(0, 0, 48, 48), 16, new Vector2(.5f, 0));
             var portal = Pickup("Time Gate - E to finish", WorldPickup.Kind.Exit, portalSprite, new Vector2(109, 0));
@@ -130,7 +131,7 @@ public static class BuildLevel01
             Selection.activeGameObject = playerObject;
             if (SceneView.lastActiveSceneView != null)
             { SceneView.lastActiveSceneView.in2DMode = true; SceneView.lastActiveSceneView.LookAt(new Vector3(52, 2, 0), Quaternion.identity, 60, true); }
-            File.WriteAllText(Status, "PASS: Level01_FrozenForest created. Native Tilemaps+CompositeCollider, Finn, 6 enemies, ranged guardian, 3 clock shards, hazards, camera, parallax, snow, HUD and intro/pause/death/win panels. C# runtime only.");
+            File.WriteAllText(Status, "PASS: Level01_FrozenForest created. Native Tilemaps+CompositeCollider, Finn, 5 enemies, 3 clock shards, hazards, camera, parallax, snow, HUD and intro/pause/death/win panels. C# runtime only.");
         }
         catch (Exception ex) { File.WriteAllText(Status, "ERROR: " + ex); Debug.LogException(ex); }
     }
@@ -192,7 +193,7 @@ public static class BuildLevel01
     static Dictionary<string, Sprite> ImportUi()
     {
         var result = new Dictionary<string,Sprite>();
-        foreach (var id in new[] {12,14,49,50,53,63,64,76,81,85,93,96,104})
+        foreach (var id in new[] {12,49,50,53,63,64,76,81,85,93,96,104})
         {
             string path = PathFor("kenney_ui-pack-pixel-adventure/Tiles/Small tiles/Thick outline/tile_" + id.ToString("D4") + ".png");
             var t = Texture(path,16,SpriteImportMode.Single);
@@ -506,8 +507,6 @@ public static class BuildLevel01
         Label(objective.transform,"Clock Label","BÁNH RĂNG ĐỒNG",15,new Vector2(0,1),new Vector2(0,1),new Vector2(20,-12),new Vector2(220,24),Ice);
         game.shardText=Label(objective.transform,"Count","0 / 3",26,new Vector2(1,1),new Vector2(1,1),new Vector2(-16,-10),new Vector2(85,34),Gold,TextAnchor.MiddleRight);
         game.objectiveText=Label(objective.transform,"Objective Text","",16,new Vector2(0,0),new Vector2(0,0),new Vector2(20,13),new Vector2(270,30),Color.white);
-        var controls=Panel(canvas.transform,"Controls",new Vector2(0,0),new Vector2(0,0),new Vector2(28,22),new Vector2(850,42),new Color(.045f,.09f,.16f,.88f),ui["12"]);
-        Label(controls.transform,"Keys","A D / ← →  Di chuyển     SPACE  Nhảy     ENTER  Đánh     E  Tương tác     ESC  Tạm dừng",15,new Vector2(.5f,.5f),new Vector2(.5f,.5f),Vector2.zero,new Vector2(820,40),Color.white);
         game.notificationText=Label(canvas.transform,"Notification","",20,new Vector2(.5f,0),new Vector2(.5f,0),new Vector2(0,115),new Vector2(1100,64),Navy,TextAnchor.MiddleCenter);
         game.notificationText.fontStyle=FontStyles.Bold;
         game.promptText=Label(canvas.transform,"Interaction Prompt","",19,new Vector2(.5f,0),new Vector2(.5f,0),new Vector2(0,78),new Vector2(700,30),Navy,TextAnchor.MiddleCenter);

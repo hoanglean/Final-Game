@@ -46,10 +46,10 @@ namespace OooAdventure
         {
             base.ShowPanel(mode);
             if (mode == Mode.Paused) return;
-            panelTitle.text = mode == Mode.Dead ? "FINN ĐÃ GỤC NGÃ" : "KẺ GIỮ BĂNG ĐÃ BỊ ĐÁNH BẠI!";
+            panelTitle.text = mode == Mode.Dead ? "Finn đã gục ngã" : "Đã hạ Kẻ Giữ Băng!";
             panelBody.text = mode == Mode.Dead
-                ? "Tránh vùng đỏ trước khi cột băng xuất hiện.\nNhảy qua đòn lao và áp sát khi boss nghỉ.\n\nThử lại sẽ hồi đầy máu cho cả Finn và boss."
-                : "ĐẤU TRƯỜNG BĂNG • HOÀN THÀNH\n\nFinn đã vượt qua hai giai đoạn của Kẻ Giữ Băng.\n\nĐây là màn boss thử nghiệm riêng.";
+                ? "Né vùng đỏ và nhảy qua đòn lao.\nÁp sát khi Kẻ Giữ Băng nghỉ."
+                : "Đã hoàn thành Chương 1.";
         }
     }
 }

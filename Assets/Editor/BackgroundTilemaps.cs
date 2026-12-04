@@ -16,7 +16,7 @@ public static class BackgroundTilemaps
 {
     const string Request = "Library/BackgroundTilemaps.request";
     const string Report = "Library/BackgroundTilemaps.txt";
-    const string ScenePath = "Assets/Scenes/Level01_FrozenForest.unity";
+    const string ScenePath = "Assets/Scenes/Chapter01/Level01_FrozenForest.unity";
     const string TileFolder = "Assets/Tiles/Level01/Background";
     const string PaletteFolder = "Assets/Palettes/Level01";
     static readonly StringBuilder results = new StringBuilder();

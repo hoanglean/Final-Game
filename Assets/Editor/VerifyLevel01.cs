@@ -16,8 +16,8 @@ public static class VerifyLevel01
     static Level01Game game;
     static FinnController player;
     static Keyboard keyboard;
-    static EnemyController mushroom,guardian;
-    static int stage,attacks;
+    static EnemyController mushroom;
+    static int stage;
     static double next,deadline,lastTrace;
     static float startX,floor;
     static readonly StringBuilder log=new StringBuilder();
@@ -47,7 +47,7 @@ public static class VerifyLevel01
                 Assert(UnityEngine.Object.FindFirstObjectByType<TilemapCollider2D>().shapeCount>0,"Ground collider missing");
                 keyboard=InputSystem.AddDevice<Keyboard>("Level01 verification keyboard");
                 foreach(var enemy in UnityEngine.Object.FindObjectsByType<EnemyController>(FindObjectsSortMode.None))
-                {enemy.enabled=false;if(enemy.kind==EnemyController.Kind.Mushroom)mushroom=enemy;if(enemy.kind==EnemyController.Kind.Guardian)guardian=enemy;}
+                {enemy.enabled=false;}
                 mushroom=UnityEngine.Object.FindObjectsByType<EnemyController>(FindObjectsSortMode.None).Where(e=>e.kind==EnemyController.Kind.Mushroom).OrderBy(e=>e.transform.position.x).First();
                 log.AppendLine("PASS: Immediate gameplay, initial health/shards and native ground collider.");Wait(.7,1);
             }
@@ -100,36 +100,25 @@ public static class VerifyLevel01
                 Assert(Mathf.Abs(player.transform.position.x-startX)<.1f,"Replay did not return to the level spawn");
                 Assert(player.GetComponent<BoxCollider2D>().enabled && player.Body.gravityScale==3,"Replay did not restore physics");
                 log.AppendLine("PASS: Death panel replay starts a fresh level at the spawn.");
-                guardian=UnityEngine.Object.FindObjectsByType<EnemyController>(FindObjectsSortMode.None)
-                    .Single(e=>e.kind==EnemyController.Kind.Guardian);
+                var finalGear=UnityEngine.Object.FindObjectsByType<WorldPickup>(FindObjectsSortMode.None)
+                    .Where(pickup=>pickup.kind==WorldPickup.Kind.ClockShard)
+                    .OrderByDescending(pickup=>pickup.transform.position.x).First();
                 game.CollectShard();game.CollectShard();
-                Warp(new Vector2(94,.1f));Wait(.6,13);
-            }
-            else if(stage==13)
-            {
-                Assert(UnityEngine.Object.FindObjectsByType<IceProjectile>(FindObjectsSortMode.None).Length>0,"Guardian did not instantiate a projectile");
-                guardian.enabled=false;foreach(var shot in UnityEngine.Object.FindObjectsByType<IceProjectile>(FindObjectsSortMode.None))UnityEngine.Object.Destroy(shot.gameObject);
-                Warp(new Vector2(97.8f,.1f));log.AppendLine("PASS: Guardian AI instantiates moving ice projectiles.");attacks=0;Wait(.3,14);
-            }
-            else if(stage==14){Keys(Key.Enter);attacks++;Wait(.17,15);}
-            else if(stage==15)
-            {
-                Keys();
-                if(attacks<4){Wait(.3,14);return;}
-                Assert(guardian.IsDead,"Guardian did not die after four sword strikes");Keys(Key.D);Wait(.35,16);
+                Warp(finalGear.transform.position);Wait(.2,16);
             }
             else if(stage==16)
             {
-                Keys();Assert(game.Shards==3,"Guardian shard was not spawned/collected");
+                Keys();Assert(game.Shards==3,"Third shard was not collected");
                 Assert(game.TryFinish() && game.CurrentMode==Level01Game.Mode.Won,"Win state missing");
-                log.AppendLine("PASS: Guardian defeated, third shard spawned/collected, 3/3 opens win panel.");
+                log.AppendLine("PASS: Third shard collected, 3/3 opens win panel.");
                 game.secondaryButton.onClick.Invoke();Wait(.7,17);
             }
             else if(stage==17)
             {
                 game=Level01Game.Instance;
-                Assert(game.Shards==0 && game.player.Health==100 && game.CurrentMode==Level01Game.Mode.Playing,"Replay did not reset health/shards/gameplay");
-                log.AppendLine("PASS: Win-panel replay loads a fresh level with 100 HP and 0 shards.");Finish("PASS\n"+log);
+                Assert(UnityEngine.SceneManagement.SceneManager.GetActiveScene().name==HomeMenu.ChapterOneScenes[1] &&
+                    game.Shards==0 && game.player.Health==100 && game.CurrentMode==Level01Game.Mode.Playing,"Next level did not start fresh");
+                log.AppendLine("PASS: Win-panel continue loads Level 02 with 100 HP and 0 shards.");Finish("PASS\n"+log);
             }
         }
         catch(Exception ex){Finish("ERROR at stage "+stage+": "+ex+"\n"+log);}

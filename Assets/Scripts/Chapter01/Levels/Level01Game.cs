@@ -2,6 +2,7 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
+using UnityEngine.Tilemaps;
 using UnityEngine.UI;
 using TMPro;
 
@@ -20,12 +21,18 @@ namespace OooAdventure
         public Button primaryButton, secondaryButton;
         public TMP_Text primaryText, secondaryText;
         public int RequiredShards = 3;
+        public string levelTitle, nextScene;
+        public bool lastGearFromGuardian;
+        public Tilemap ground;
+        public TileBase slipperyTile;
         public int Shards { get; private set; }
         public Mode CurrentMode { get; private set; }
         public bool IsPlaying => CurrentMode == Mode.Playing;
         float notificationUntil, promptUntil;
         AudioSource audioSource;
         AudioClip cue;
+        Sprite retryIcon;
+        SpriteState retrySprites;
         void Awake()
         {
             Instance = this; Time.timeScale = 1;
@@ -41,7 +48,9 @@ namespace OooAdventure
             for (int i = 0; i < samples.Length; i++) samples[i] = Mathf.Sin(i * 2 * Mathf.PI * 440 / 44100) * (1f - (float)i / samples.Length);
             cue = AudioClip.Create("Soft gameplay cue", samples.Length, 1, 44100, false); cue.SetData(samples, 0);
             primaryButton.onClick.AddListener(GoHome);
-            secondaryButton.onClick.AddListener(RestartLevel);
+            retryIcon = secondaryButton.image.sprite;
+            retrySprites = secondaryButton.spriteState;
+            secondaryButton.onClick.AddListener(ContinueOrRestart);
             resumeButton.onClick.AddListener(BeginRun);
             homeButton.interactable = true;
             homeButton.onClick.AddListener(GoHome);
@@ -60,7 +69,7 @@ namespace OooAdventure
         public void CollectShard()
         {
             Shards = Mathf.Min(RequiredShards, Shards + 1); RefreshHud(); PlayTone(1000, .12f);
-            Notify(Shards == RequiredShards ? "Đủ 3 bánh răng! Tới cổng cuối rừng và nhấn E để sửa cổng." : "Đã nhặt được một bánh răng đồng!", 4);
+            Notify(Shards == RequiredShards ? "Đủ 3 bánh răng! Tới cuối màn và nhấn E để mở cổng." : "Đã nhặt được một bánh răng đồng!", 4);
         }
         public virtual void RefreshHud()
         {
@@ -91,13 +100,29 @@ namespace OooAdventure
         { yield return new WaitForSeconds(1f); ShowPanel(Mode.Dead); }
         public bool TryFinish()
         {
-            if (Shards < RequiredShards) { Notify("Cần đủ 3 bánh răng để sửa cổng. Bánh răng cuối do kẻ giữ cổng canh giữ.", 5); 
-            return false; 
+            if (Shards < RequiredShards)
+            {
+                Notify(lastGearFromGuardian
+                    ? "Cần đủ 3 bánh răng. Bánh răng cuối do kẻ giữ cổng canh giữ."
+                    : "Cần đủ 3 bánh răng để mở cổng. Kiểm tra lại các lối đi phía trước.", 5);
+                return false;
             }
             ShowPanel(Mode.Won); return true;
         }
         public void RestartLevel()
         { Time.timeScale = 1; SceneManager.LoadScene(SceneManager.GetActiveScene().name); }
+        bool CanContinue => CurrentMode == Mode.Won && !string.IsNullOrEmpty(nextScene)
+            && Application.CanStreamedLevelBeLoaded(nextScene);
+
+        void ContinueOrRestart()
+        {
+            if (!CanContinue) { RestartLevel(); return; }
+            Time.timeScale = 1;
+            SceneManager.LoadScene(nextScene);
+        }
+
+        public bool IsSlippery(Vector2 feet) => ground != null && slipperyTile != null
+            && ground.GetTile(ground.WorldToCell(feet)) == slipperyTile;
         void GoHome()
         {
             Time.timeScale = 1;
@@ -111,11 +136,19 @@ namespace OooAdventure
             resultPanel.SetActive(!paused);
             if (paused) return;
             secondaryButton.gameObject.SetActive(true);
-            secondaryText.text = "CHƠI LẠI TỪ ĐẦU";
+            bool advance = CanContinue;
+            if (retryIcon != null)
+            {
+                secondaryButton.image.sprite = advance ? resumeButton.image.sprite : retryIcon;
+                secondaryButton.spriteState = advance ? resumeButton.spriteState : retrySprites;
+            }
             if (mode == Mode.Dead)
-            { panelTitle.text = "ĐỪNG BỎ CUỘC, FINN!"; panelBody.text = "Chọn chơi lại để bắt đầu màn từ đầu."; }
+            { panelTitle.text = "Đừng bỏ cuộc, Finn!"; panelBody.text = "Chơi lại để bắt đầu màn từ đầu."; }
             else
-            { panelTitle.text = "ĐÃ SỬA CỔNG THỜI GIAN!"; panelBody.text = "MÀN 01 HOÀN THÀNH\n\nFinn đã thu thập đủ 3 bánh răng\nvà tìm được lối ra khỏi rừng băng.\n\nHành trình tới hang băng sẽ tiếp tục ở màn 02."; }
+            {
+                panelTitle.text = "Đã mở cổng thời gian!";
+                panelBody.text = string.IsNullOrEmpty(levelTitle) ? "Đã thu thập đủ bánh răng." : levelTitle;
+            }
         }
         public void PlayTone(float frequency, float duration)
         { if (audioSource != null && cue != null) { audioSource.pitch = frequency / 440; audioSource.PlayOneShot(cue, .5f); } }

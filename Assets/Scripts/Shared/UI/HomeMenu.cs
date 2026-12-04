@@ -14,14 +14,26 @@ namespace OooAdventure
         public const string ForestScene = "Level01_FrozenForest";
         public const string BossScene = "Boss01_FrostGuardian";
 
+        public static string[] ChapterOneScenes { get; } =
+        {
+            ForestScene, "Level02_FrozenForest", "Level03_FrozenForest",
+            "Level04_IceCave", "Level05_IceCave", "Level06_IceCave",
+            "Level07_IceCastle", "Level08_IceCastle", "Level09_IceCastle"
+        };
+
         [SerializeField] GameObject mainPanel, guidePanel, chapterPanel;
         [SerializeField] GameObject[] levelPanels;
 
         GameObject currentPanel, areaPanel, selectedChapter;
         Button[] areaLevels;
         TMP_Text areaHeading, areaSubtitle;
-        TMP_Text[] areaCaptions;
-        Sprite lockedLevelIcon;
+
+        [System.Serializable]
+        struct LevelIcon
+        {
+            public Sprite normal, highlighted, pressed, locked;
+        }
+        [SerializeField] LevelIcon[] levelIcons;
         bool loading;
 
         void Start()
@@ -35,17 +47,9 @@ namespace OooAdventure
                 .Where(button => button.name != "Back")
                 .OrderBy(button => ((RectTransform)button.transform).anchoredPosition.x)
                 .ToArray();
-            lockedLevelIcon = areaLevels.First(button => !button.interactable).transform.Find("Icon").GetComponent<Image>().sprite;
 
-            areaCaptions = areaPanel.GetComponentsInChildren<TMP_Text>(true)
-                .Where(label => label.name.StartsWith("Level Caption", System.StringComparison.Ordinal))
-                .OrderBy(label => label.rectTransform.anchoredPosition.x)
-                .ToArray();
             for (int i = 0; i < areaLevels.Length; i++)
-            {
-                areaLevels[i].name = areaCaptions[i].text = "LV" + (i + 1);
-                areaCaptions[i].color = new Color(.94f, .97f, 1f);
-            }
+                areaLevels[i].name = "LV " + (i + 1);
 
             foreach (var chapter in levelPanels)
             {
@@ -65,8 +69,8 @@ namespace OooAdventure
                             break;
                         default:
                             area.interactable = true;
-                            string firstScene = area.name == "Rừng Băng" ? ForestScene : null;
-                            area.onClick.AddListener(() => ShowArea(chapter, area, firstScene));
+                            int startIndex = area.name switch { "Rừng Băng" => 0, "Hang Băng" => 3, "Lâu Đài Băng" => 6, _ => -1 };
+                            area.onClick.AddListener(() => ShowArea(chapter, area, startIndex));
                             break;
                     }
                 }
@@ -75,34 +79,37 @@ namespace OooAdventure
             ShowMain();
         }
 
-        void ShowArea(GameObject chapter, Button area, string firstScene)
+        void ShowArea(GameObject chapter, Button area, int startIndex)
         {
             selectedChapter = chapter;
             areaHeading.text = area.name;
             const int levelCount = 3;
-            bool firstPlayable = !string.IsNullOrEmpty(firstScene) && Application.CanStreamedLevelBeLoaded(firstScene);
-            areaSubtitle.text = firstPlayable ? "Chọn cấp độ để chơi" : "Các cấp độ đang phát triển";
-            var areaIcon = area.transform.Find("Icon").GetComponent<Image>().sprite;
+            areaSubtitle.text = startIndex >= 0 && Application.CanStreamedLevelBeLoaded(ChapterOneScenes[startIndex])
+                ? "Chọn cấp độ" : "Các cấp độ đang phát triển";
             for (int i = 0; i < areaLevels.Length; i++)
             {
                 var level = areaLevels[i];
                 bool visible = i < levelCount;
                 level.gameObject.SetActive(visible);
-                areaCaptions[i].gameObject.SetActive(visible);
                 if (!visible) continue;
 
                 float x = (i - (levelCount - 1) / 2f) * 200f;
                 var levelRect = (RectTransform)level.transform;
                 levelRect.anchoredPosition = new Vector2(x, levelRect.anchoredPosition.y);
-                var captionRect = areaCaptions[i].rectTransform;
-                captionRect.anchoredPosition = new Vector2(x, captionRect.anchoredPosition.y);
-                bool playable = i == 0 && firstPlayable;
+                string scene = startIndex >= 0 ? ChapterOneScenes[startIndex + i] : null;
+                bool playable = scene != null && Application.CanStreamedLevelBeLoaded(scene);
                 level.interactable = playable;
                 level.onClick = new Button.ButtonClickedEvent();
-                if (playable) level.onClick.AddListener(() => Load(firstScene));
-                var icon = level.transform.Find("Icon").GetComponent<Image>();
-                icon.sprite = playable ? areaIcon : lockedLevelIcon;
-                icon.color = playable ? Color.white : new Color(.59f, .73f, .84f);
+                if (playable) level.onClick.AddListener(() => Load(scene));
+                var icon = levelIcons[i];
+                level.image.sprite = playable ? icon.normal : icon.locked;
+                level.spriteState = new SpriteState
+                {
+                    highlightedSprite = icon.highlighted,
+                    selectedSprite = icon.highlighted,
+                    pressedSprite = icon.pressed,
+                    disabledSprite = icon.locked
+                };
             }
             Show(areaPanel);
         }

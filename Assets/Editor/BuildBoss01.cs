@@ -16,7 +16,7 @@ using OooAdventure;
 
 public static class BuildBoss01
 {
-    public const string ScenePath = "Assets/Scenes/Boss01_FrostGuardian.unity";
+    public const string ScenePath = "Assets/Scenes/Chapter01/Boss01_FrostGuardian.unity";
     const string Status = "Library/Boss01Build.txt";
     const string Prefabs = "Assets/Prefabs/Chapter01/Bosses";
     static Material material;
@@ -217,8 +217,6 @@ public static class BuildBoss01
         var defaultFill=AssetDatabase.GetBuiltinExtraResource<UnityEngine.Sprite>("UI/Skin/UISprite.psd");
         game.healthFill.sprite=defaultFill;game.healthText.color=new Color(.025f,.07f,.14f);game.healthText.fontStyle=FontStyles.Bold;
         var objective=game.objectiveText.transform.parent.gameObject;objective.SetActive(false);
-        var controls=canvas.transform.Find("Controls");controls.GetComponent<RectTransform>().sizeDelta=new Vector2(810,42);
-        controls.GetComponentInChildren<TMP_Text>().text="A D / ← →  Di chuyển      SPACE  Nhảy      ENTER  Đánh      ESC  Tạm dừng";
         var bar=Panel(canvas.transform,"Boss Health",new Vector2(.5f,1),new Vector2(.5f,1),new Vector2(0,-140),new Vector2(660,106),new Color(.035f,.07f,.14f,.96f),Ui(12));
         Label(bar.transform,"Name","KẺ GIỮ BĂNG",25,new Vector2(0,26),new Vector2(570,36),Ice).fontStyle=FontStyles.Bold;
         Panel(bar.transform,"Track",new Vector2(.5f,.5f),new Vector2(.5f,.5f),new Vector2(0,-5),new Vector2(600,20),new Color(.1f,.17f,.25f));

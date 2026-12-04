@@ -1,0 +1,741 @@
+fileFormatVersion: 2
+guid: e6b4c90c099eecf428dbcb64f259354e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8786029100673489561
+    second: CryptGatekeeper_0
+  - first:
+      213: 2683376219743140538
+    second: CryptGatekeeper_1
+  - first:
+      213: -8076692111487269630
+    second: CryptGatekeeper_2
+  - first:
+      213: 4582845683723794543
+    second: CryptGatekeeper_3
+  - first:
+      213: -8794801117207465119
+    second: CryptGatekeeper_4
+  - first:
+      213: 7253045980914636769
+    second: CryptGatekeeper_5
+  - first:
+      213: -5701575532009316112
+    second: CryptGatekeeper_6
+  - first:
+      213: -6222672084839752689
+    second: CryptGatekeeper_7
+  - first:
+      213: 4299017450006473449
+    second: CryptGatekeeper_8
+  - first:
+      213: 8364140482499326053
+    second: CryptGatekeeper_9
+  - first:
+      213: 2702399316273512414
+    second: CryptGatekeeper_10
+  - first:
+      213: 5952465865237006548
+    second: CryptGatekeeper_11
+  - first:
+      213: -3338880912049598472
+    second: CryptGatekeeper_12
+  - first:
+      213: -1512796394121048989
+    second: CryptGatekeeper_13
+  - first:
+      213: -3539863011055625080
+    second: CryptGatekeeper_14
+  - first:
+      213: -9170305725939543558
+    second: CryptGatekeeper_15
+  - first:
+      213: -3803630915813311900
+    second: CryptGatekeeper_16
+  - first:
+      213: 1798811278648099717
+    second: CryptGatekeeper_17
+  - first:
+      213: -7559457173679459321
+    second: CryptGatekeeper_18
+  - first:
+      213: -6702231303989188868
+    second: CryptGatekeeper_19
+  - first:
+      213: 4199747545321974202
+    second: CryptGatekeeper_20
+  - first:
+      213: 5071420685893973465
+    second: CryptGatekeeper_21
+  - first:
+      213: 438470959786663965
+    second: CryptGatekeeper_22
+  - first:
+      213: -9151599527036330506
+    second: CryptGatekeeper_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CryptGatekeeper_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 148
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99a53ebaaee3ee970800000000000000
+      internalID: 8786029100673489561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CryptGatekeeper_1
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 148
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba358864744d3520800000000000000
+      internalID: 2683376219743140538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CryptGatekeeper_2
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 149
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2050a961153d9ef80800000000000000
+      internalID: -8076692111487269630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CryptGatekeeper_3
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 149
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f68f9ce4ed9899f30800000000000000
+      internalID: 4582845683723794543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CryptGatekeeper_4
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 148
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 163f3a21bf692f580800000000000000
+      internalID: -8794801117207465119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CryptGatekeeper_5
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 148
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e7ddff24eef7a460800000000000000
+      internalID: 7253045980914636769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CryptGatekeeper_6
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 100
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f0a68a034fefd0b0800000000000000
+      internalID: -5701575532009316112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CryptGatekeeper_7
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 100
+        width: 41
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0c136d35b0a4a9a0800000000000000
+      internalID: -6222672084839752689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CryptGatekeeper_8
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 100
+        width: 41
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ea67d6f79d29ab30800000000000000
+      internalID: 4299017450006473449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CryptGatekeeper_9
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 100
+        width: 41
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56036d62475631470800000000000000
+      internalID: 8364140482499326053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CryptGatekeeper_10
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 100
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edfbdb73cd9d08520800000000000000
+      internalID: 2702399316273512414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CryptGatekeeper_11
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 100
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d8071bba286b9250800000000000000
+      internalID: 5952465865237006548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CryptGatekeeper_12
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 52
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ff83f92089e9a1d0800000000000000
+      internalID: -3338880912049598472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CryptGatekeeper_13
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 52
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c4ce6d1b7710be0800000000000000
+      internalID: -1512796394121048989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CryptGatekeeper_14
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 52
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88c1c70b851efdec0800000000000000
+      internalID: -3539863011055625080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CryptGatekeeper_15
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 52
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af194a357878cb080800000000000000
+      internalID: -9170305725939543558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CryptGatekeeper_16
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 52
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46af046a5d9c63bc0800000000000000
+      internalID: -3803630915813311900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CryptGatekeeper_17
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 52
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58349c1d359a6f810800000000000000
+      internalID: 1798811278648099717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CryptGatekeeper_18
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 4
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 704be0490c9671790800000000000000
+      internalID: -7559457173679459321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CryptGatekeeper_19
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 4
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf6a8339324ecf2a0800000000000000
+      internalID: -6702231303989188868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CryptGatekeeper_20
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 4
+        width: 34
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab92c392420884a30800000000000000
+      internalID: 4199747545321974202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CryptGatekeeper_21
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 3
+        width: 38
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d537498e3e416640800000000000000
+      internalID: 5071420685893973465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CryptGatekeeper_22
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 3
+        width: 38
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d10a86ac303c51600800000000000000
+      internalID: 438470959786663965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CryptGatekeeper_23
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 3
+        width: 38
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fddd58a7bcfef080800000000000000
+      internalID: -9151599527036330506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CryptGatekeeper_0: 8786029100673489561
+      CryptGatekeeper_1: 2683376219743140538
+      CryptGatekeeper_10: 2702399316273512414
+      CryptGatekeeper_11: 5952465865237006548
+      CryptGatekeeper_12: -3338880912049598472
+      CryptGatekeeper_13: -1512796394121048989
+      CryptGatekeeper_14: -3539863011055625080
+      CryptGatekeeper_15: -9170305725939543558
+      CryptGatekeeper_16: -3803630915813311900
+      CryptGatekeeper_17: 1798811278648099717
+      CryptGatekeeper_18: -7559457173679459321
+      CryptGatekeeper_19: -6702231303989188868
+      CryptGatekeeper_2: -8076692111487269630
+      CryptGatekeeper_20: 4199747545321974202
+      CryptGatekeeper_21: 5071420685893973465
+      CryptGatekeeper_22: 438470959786663965
+      CryptGatekeeper_23: -9151599527036330506
+      CryptGatekeeper_3: 4582845683723794543
+      CryptGatekeeper_4: -8794801117207465119
+      CryptGatekeeper_5: 7253045980914636769
+      CryptGatekeeper_6: -5701575532009316112
+      CryptGatekeeper_7: -6222672084839752689
+      CryptGatekeeper_8: 4299017450006473449
+      CryptGatekeeper_9: 8364140482499326053
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,6 +1,6 @@
 ﻿# Boss 01 – Kẻ Giữ Băng
 
-Mở `Assets/Scenes/Boss01_FrostGuardian.unity`, chọn Game rồi nhấn Play.
+Mở `Assets/Scenes/Chapter01/Boss01_FrostGuardian.unity`, chọn Game rồi nhấn Play.
 
 - A/D hoặc mũi tên: di chuyển. Space: nhảy. Enter: đánh kiếm. Esc: Pause.
 - Boss có 630 máu, kiếm Finn gây 35 sát thương. Từ nửa máu trở xuống boss chuyển sang giai đoạn 2.

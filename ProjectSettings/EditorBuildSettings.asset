@@ -9,10 +9,34 @@ EditorBuildSettings:
     path: Assets/Scenes/Home.unity
     guid: 804933f3922b423d97138b0251cc2442
   - enabled: 1
-    path: Assets/Scenes/Level01_FrozenForest.unity
+    path: Assets/Scenes/Chapter01/Level01_FrozenForest.unity
     guid: e5c8ceea33a4ef347aefcf6a938f651c
   - enabled: 1
-    path: Assets/Scenes/Boss01_FrostGuardian.unity
+    path: Assets/Scenes/Chapter01/Level02_FrozenForest.unity
+    guid: 173fa007718125a46a47f86617519a29
+  - enabled: 1
+    path: Assets/Scenes/Chapter01/Level03_FrozenForest.unity
+    guid: 1b1558bd075bfc04eb07afd40880c530
+  - enabled: 1
+    path: Assets/Scenes/Chapter01/Level04_IceCave.unity
+    guid: 62783fc2b04135144b1b1865f2998181
+  - enabled: 1
+    path: Assets/Scenes/Chapter01/Level05_IceCave.unity
+    guid: 1eea4b951e7621841b48a7f394516491
+  - enabled: 1
+    path: Assets/Scenes/Chapter01/Level06_IceCave.unity
+    guid: 731708d0d1411a54c8391aff4a37c266
+  - enabled: 1
+    path: Assets/Scenes/Chapter01/Level07_IceCastle.unity
+    guid: 938431a51ee06ac42b25abffe2767720
+  - enabled: 1
+    path: Assets/Scenes/Chapter01/Level08_IceCastle.unity
+    guid: d9a13004413a99c4b96fb812e5aefe41
+  - enabled: 1
+    path: Assets/Scenes/Chapter01/Level09_IceCastle.unity
+    guid: de2464c72899d43458070e7dee6b6455
+  - enabled: 1
+    path: Assets/Scenes/Chapter01/Boss01_FrostGuardian.unity
     guid: 5c442a6e9b5ef554da1babff482f3088
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

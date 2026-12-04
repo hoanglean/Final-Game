@@ -111,7 +111,7 @@ public static class ApplySlideCombat
                 ConfigureClip(clip, clip.name == "Finn_Attack");
             }
             AssetDatabase.SaveAssets();
-            foreach (string path in new[] { "Assets/Scenes/Level01_FrozenForest.unity", "Assets/Scenes/Boss01_FrostGuardian.unity" })
+            foreach (string path in new[] { "Assets/Scenes/Chapter01/Level01_FrozenForest.unity", "Assets/Scenes/Chapter01/Boss01_FrostGuardian.unity" })
             {
                 bool opened = path != active.path;
                 var scene = opened ? EditorSceneManager.OpenScene(path, OpenSceneMode.Additive) : active;

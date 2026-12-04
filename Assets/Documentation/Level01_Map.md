@@ -1,6 +1,6 @@
 # Chỉnh map Level 01 bằng Tile Palette
 
-Mở scene `Assets/Scenes/Level01_FrozenForest.unity`. Map đã được lưu sẵn trong scene, không cần chạy trình dựng map để vẽ hoặc chơi.
+Mở scene `Assets/Scenes/Chapter01/Level01_FrozenForest.unity`. Map đã được lưu sẵn trong scene, không cần chạy trình dựng map để vẽ hoặc chơi.
 
 ## Thư mục
 

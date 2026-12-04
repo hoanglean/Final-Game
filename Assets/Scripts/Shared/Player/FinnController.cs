@@ -52,12 +52,20 @@ namespace OooAdventure
         }
         void FixedUpdate()
         {
-            if (IsDead || Level01Game.Instance == null || !Level01Game.Instance.IsPlaying) return;
+            var game = Level01Game.Instance;
+            if (IsDead || game == null || !game.IsPlaying) return;
             var bounds = bodyCollider.bounds;
             Grounded = Body.linearVelocityY <= .1f && Physics2D.OverlapBox(
                 new Vector2(bounds.center.x, bounds.min.y - .035f), new Vector2(bounds.size.x * .72f, .09f), 0, groundMask);
             if (Grounded) lastGrounded = Time.time;
-            if (Time.time > hurtUntil) Body.linearVelocityX = movement * moveSpeed;
+            if (Time.time > hurtUntil)
+            {
+                float targetSpeed = movement * moveSpeed;
+                bool onIce = Grounded && game.IsSlippery(new Vector2(bounds.center.x, bounds.min.y - .06f));
+                Body.linearVelocityX = onIce
+                    ? Mathf.MoveTowards(Body.linearVelocityX, targetSpeed, 10f * Time.fixedDeltaTime)
+                    : targetSpeed;
+            }
             if (jumpUntil > Time.time && Time.time - lastGrounded < .1f && Time.time > hurtUntil)
             {
                 Body.linearVelocityY = jumpSpeed; jumpUntil = 0; lastGrounded = -10; Grounded = false;
