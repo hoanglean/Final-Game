@@ -16,6 +16,8 @@ namespace OooAdventure
         public Image healthFill;
         public TMP_Text healthText, shardText, objectiveText, notificationText, promptText, panelTitle, panelBody;
         [SerializeField] GameObject notificationPanel, promptPanel;
+        [SerializeField] AudioSource gameplayAudio;
+        [SerializeField] AudioClip gearSound, healingSound, switchSound, victorySound;
         public GameObject overlay, pausePanel, resultPanel;
         public Button resumeButton, homeButton;
         public Button primaryButton, secondaryButton;
@@ -25,12 +27,13 @@ namespace OooAdventure
         public bool lastGearFromGuardian;
         public Tilemap ground;
         public TileBase slipperyTile;
+        public TileBase conveyorTile;
+        public Tilemap conveyorPlatforms;
+        public float conveyorSpeed;
         public int Shards { get; private set; }
         public Mode CurrentMode { get; private set; }
         public bool IsPlaying => CurrentMode == Mode.Playing;
         float notificationUntil, promptUntil;
-        AudioSource audioSource;
-        AudioClip cue;
         Sprite retryIcon;
         SpriteState retrySprites;
         void Awake()
@@ -40,13 +43,18 @@ namespace OooAdventure
             Physics2D.IgnoreLayerCollision(LayerMask.NameToLayer("Enemy"), LayerMask.NameToLayer("Enemy"));
             Physics2D.IgnoreLayerCollision(LayerMask.NameToLayer("PlayerSword"), LayerMask.NameToLayer("Player"));
             Physics2D.IgnoreLayerCollision(LayerMask.NameToLayer("PlayerSword"), LayerMask.NameToLayer("PlayerSword"));
+            int shieldLayer = LayerMask.NameToLayer("JakeShield");
+            if (shieldLayer >= 0)
+            {
+                Physics2D.IgnoreLayerCollision(shieldLayer, LayerMask.NameToLayer("Player"));
+                Physics2D.IgnoreLayerCollision(shieldLayer, LayerMask.NameToLayer("Ground"));
+                Physics2D.IgnoreLayerCollision(shieldLayer, LayerMask.NameToLayer("Pickup"));
+                Physics2D.IgnoreLayerCollision(shieldLayer, LayerMask.NameToLayer("PlayerSword"));
+                Physics2D.IgnoreLayerCollision(shieldLayer, shieldLayer);
+            }
         }
         protected virtual void Start()
         {
-            audioSource = gameObject.AddComponent<AudioSource>(); audioSource.playOnAwake = false; audioSource.volume = .12f;
-            var samples = new float[4410];
-            for (int i = 0; i < samples.Length; i++) samples[i] = Mathf.Sin(i * 2 * Mathf.PI * 440 / 44100) * (1f - (float)i / samples.Length);
-            cue = AudioClip.Create("Soft gameplay cue", samples.Length, 1, 44100, false); cue.SetData(samples, 0);
             primaryButton.onClick.AddListener(GoHome);
             retryIcon = secondaryButton.image.sprite;
             retrySprites = secondaryButton.spriteState;
@@ -68,7 +76,7 @@ namespace OooAdventure
         { CurrentMode = Mode.Playing; overlay.SetActive(false); Time.timeScale = 1; }
         public void CollectShard()
         {
-            Shards = Mathf.Min(RequiredShards, Shards + 1); RefreshHud(); PlayTone(1000, .12f);
+            Shards = Mathf.Min(RequiredShards, Shards + 1); RefreshHud(); PlaySound(gearSound);
             Notify(Shards == RequiredShards ? "Đủ 3 bánh răng! Tới cuối màn và nhấn E để mở cổng." : "Đã nhặt được một bánh răng đồng!", 4);
         }
         public virtual void RefreshHud()
@@ -123,6 +131,10 @@ namespace OooAdventure
 
         public bool IsSlippery(Vector2 feet) => ground != null && slipperyTile != null
             && ground.GetTile(ground.WorldToCell(feet)) == slipperyTile;
+        public bool IsOnConveyor(Vector2 feet) => conveyorTile != null &&
+            ((ground != null && ground.GetTile(ground.WorldToCell(feet)) == conveyorTile) ||
+             (conveyorPlatforms != null && conveyorPlatforms.GetTile(conveyorPlatforms.WorldToCell(feet)) == conveyorTile));
+
         void GoHome()
         {
             Time.timeScale = 1;
@@ -135,6 +147,7 @@ namespace OooAdventure
             pausePanel.SetActive(paused);
             resultPanel.SetActive(!paused);
             if (paused) return;
+            if (mode == Mode.Won) PlaySound(victorySound);
             secondaryButton.gameObject.SetActive(true);
             bool advance = CanContinue;
             if (retryIcon != null)
@@ -150,9 +163,15 @@ namespace OooAdventure
                 panelBody.text = string.IsNullOrEmpty(levelTitle) ? "Đã thu thập đủ bánh răng." : levelTitle;
             }
         }
-        public void PlayTone(float frequency, float duration)
-        { if (audioSource != null && cue != null) { audioSource.pitch = frequency / 440; audioSource.PlayOneShot(cue, .5f); } }
+        public void PlayHealingSound() => PlaySound(healingSound);
+        public void PlaySwitchSound() => PlaySound(switchSound);
+
+        void PlaySound(AudioClip clip)
+        {
+            if (gameplayAudio && clip) gameplayAudio.PlayOneShot(clip);
+        }
+
         void OnDestroy()
-        { if (Instance == this) { Instance = null; Time.timeScale = 1; } if (cue != null) Destroy(cue); }
+        { if (Instance == this) { Instance = null; Time.timeScale = 1; } }
     }
 }

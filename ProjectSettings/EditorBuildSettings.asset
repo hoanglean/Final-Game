@@ -38,6 +38,66 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Chapter01/Boss01_FrostGuardian.unity
     guid: 5c442a6e9b5ef554da1babff482f3088
+  - enabled: 1
+    path: Assets/Scenes/Chapter02/C2_01_CityGate.unity
+    guid: d35a1f0df211a394888b147cc10619d4
+  - enabled: 1
+    path: Assets/Scenes/Chapter02/C2_02_CityGate.unity
+    guid: 636482ae051a8c0499cd8609e2aeb80b
+  - enabled: 1
+    path: Assets/Scenes/Chapter02/C2_03_CityGate.unity
+    guid: 8b853512dd03bf948892c4d4e0582d68
+  - enabled: 1
+    path: Assets/Scenes/Chapter02/C2_04_Factory.unity
+    guid: 4aeadd8e4e303d640bc708542ec4e9a3
+  - enabled: 1
+    path: Assets/Scenes/Chapter02/C2_05_Factory.unity
+    guid: bdac3410658fa174095eddf82adfb37e
+  - enabled: 1
+    path: Assets/Scenes/Chapter02/C2_06_Factory.unity
+    guid: fc92504e7c0f26e4787813ee34c67785
+  - enabled: 1
+    path: Assets/Scenes/Chapter02/C2_07_ControlRoom.unity
+    guid: 0917020f281060349a580e4418d5a10c
+  - enabled: 1
+    path: Assets/Scenes/Chapter02/C2_08_ControlRoom.unity
+    guid: 7e71fe21cb39d4e4fb7c54a2f15ccfb4
+  - enabled: 1
+    path: Assets/Scenes/Chapter02/C2_09_ControlRoom.unity
+    guid: ef29a7b95d743d442a6338bd10708a5f
+  - enabled: 1
+    path: Assets/Scenes/Chapter02/Boss02_MechaBoss.unity
+    guid: 700a4d757b8021f43bd51a15e18ce971
+  - enabled: 1
+    path: Assets/Scenes/Chapter03/C3_01_Village.unity
+    guid: ac89b35dd6ca63e41b053dcfe0f4aa6b
+  - enabled: 1
+    path: Assets/Scenes/Chapter03/C3_02_Village.unity
+    guid: 9ab8de3aea74adc45ab44a4bd2a69c8e
+  - enabled: 1
+    path: Assets/Scenes/Chapter03/C3_03_Village.unity
+    guid: 8ed9510526215e84b91e29c30348c7e2
+  - enabled: 1
+    path: Assets/Scenes/Chapter03/C3_04_Stronghold.unity
+    guid: 4c531427633a33e4cbc1998e66294014
+  - enabled: 1
+    path: Assets/Scenes/Chapter03/C3_05_Stronghold.unity
+    guid: c4d7aa94ba79c3344a569464a086fcf7
+  - enabled: 1
+    path: Assets/Scenes/Chapter03/C3_06_Stronghold.unity
+    guid: e2d7a99a84ae83040ae662a584354dba
+  - enabled: 1
+    path: Assets/Scenes/Chapter03/C3_07_ThroneHall.unity
+    guid: 9dbfcef57c63d84458a623e1757a579d
+  - enabled: 1
+    path: Assets/Scenes/Chapter03/C3_08_ThroneHall.unity
+    guid: 97522eba8550bda4892b16909328cf96
+  - enabled: 1
+    path: Assets/Scenes/Chapter03/C3_09_ThroneHall.unity
+    guid: 47e5690946b66cd43b50745845aeea25
+  - enabled: 1
+    path: Assets/Scenes/Chapter03/Boss03_DarkKnight.unity
+    guid: 18723f6feefe2d942a8f64b78b6d4478
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

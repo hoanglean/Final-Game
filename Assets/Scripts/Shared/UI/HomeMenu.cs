@@ -20,6 +20,12 @@ namespace OooAdventure
             "Level04_IceCave", "Level05_IceCave", "Level06_IceCave",
             "Level07_IceCastle", "Level08_IceCastle", "Level09_IceCastle"
         };
+        public static readonly string[][] Chapters = {
+            ChapterOneScenes,
+            new[]{"C2_01_CityGate","C2_02_CityGate","C2_03_CityGate","C2_04_Factory","C2_05_Factory","C2_06_Factory","C2_07_ControlRoom","C2_08_ControlRoom","C2_09_ControlRoom"},
+            new[]{"C3_01_Village","C3_02_Village","C3_03_Village","C3_04_Stronghold","C3_05_Stronghold","C3_06_Stronghold","C3_07_ThroneHall","C3_08_ThroneHall","C3_09_ThroneHall"}
+        };
+        public static readonly string[] BossScenes={BossScene,"Boss02_MechaBoss","Boss03_DarkKnight"};
 
         [SerializeField] GameObject mainPanel, guidePanel, chapterPanel;
         [SerializeField] GameObject[] levelPanels;
@@ -53,6 +59,11 @@ namespace OooAdventure
 
             foreach (var chapter in levelPanels)
             {
+                int chapterIndex=System.Array.IndexOf(levelPanels,chapter);
+                var levels=Chapters[chapterIndex];
+                var unavailable = chapter.transform.Find("Unavailable");
+                if (unavailable) unavailable.gameObject.SetActive(false);
+                string bossScene=BossScenes[chapterIndex];
                 foreach (var area in chapter.GetComponentsInChildren<Button>(true))
                 {
                     if (area.name == "Back") continue;
@@ -60,17 +71,18 @@ namespace OooAdventure
                     switch (area.name)
                     {
                         case "Frost Guardian":
-                            area.interactable = Application.CanStreamedLevelBeLoaded(BossScene);
-                            area.onClick.AddListener(PlayBoss);
-                            break;
                         case "Mecha Boss":
                         case "Hiệp Sĩ Bóng Tối":
-                            area.interactable = false;
+                            area.interactable = Application.CanStreamedLevelBeLoaded(bossScene);
+                            area.onClick.AddListener(()=>Load(bossScene));
                             break;
                         default:
                             area.interactable = true;
-                            int startIndex = area.name switch { "Rừng Băng" => 0, "Hang Băng" => 3, "Lâu Đài Băng" => 6, _ => -1 };
-                            area.onClick.AddListener(() => ShowArea(chapter, area, startIndex));
+                            int startIndex = area.name switch {
+                                "Rừng Băng" or "Cổng Thành" or "Làng Hoang" => 0,
+                                "Hang Băng" or "Nhà Máy" or "Thành Trì" => 3,
+                                "Lâu Đài Băng" or "Phòng Điều Khiển" or "Sảnh Ngai" => 6, _ => -1 };
+                            area.onClick.AddListener(() => ShowArea(chapter, area, levels,startIndex));
                             break;
                     }
                 }
@@ -79,12 +91,12 @@ namespace OooAdventure
             ShowMain();
         }
 
-        void ShowArea(GameObject chapter, Button area, int startIndex)
+        void ShowArea(GameObject chapter, Button area, string[] levels,int startIndex)
         {
             selectedChapter = chapter;
             areaHeading.text = area.name;
             const int levelCount = 3;
-            areaSubtitle.text = startIndex >= 0 && Application.CanStreamedLevelBeLoaded(ChapterOneScenes[startIndex])
+            areaSubtitle.text = startIndex >= 0 && Application.CanStreamedLevelBeLoaded(levels[startIndex])
                 ? "Chọn cấp độ" : "Các cấp độ đang phát triển";
             for (int i = 0; i < areaLevels.Length; i++)
             {
@@ -96,7 +108,7 @@ namespace OooAdventure
                 float x = (i - (levelCount - 1) / 2f) * 200f;
                 var levelRect = (RectTransform)level.transform;
                 levelRect.anchoredPosition = new Vector2(x, levelRect.anchoredPosition.y);
-                string scene = startIndex >= 0 ? ChapterOneScenes[startIndex + i] : null;
+                string scene = startIndex >= 0 ? levels[startIndex + i] : null;
                 bool playable = scene != null && Application.CanStreamedLevelBeLoaded(scene);
                 level.interactable = playable;
                 level.onClick = new Button.ButtonClickedEvent();

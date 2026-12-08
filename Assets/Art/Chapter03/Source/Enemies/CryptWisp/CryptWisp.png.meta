@@ -97,7 +97,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -111,7 +111,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 23
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -135,7 +135,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -160,463 +160,529 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: CryptWisp_0
+      name: CryptWisp_Idle_0
       rect:
         serializedVersion: 2
-        x: 3
-        y: 154
-        width: 39
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 144
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0c1e6ef1b0e315300800000000000000
-      internalID: 239040472728134080
+      spriteID: bb157881006dabf499372b2993986fd7
+      internalID: 514720731
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptWisp_1
+      name: CryptWisp_Idle_1
       rect:
         serializedVersion: 2
-        x: 51
-        y: 155
-        width: 39
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 48
+        y: 144
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: eebb44ddbdba73f20800000000000000
-      internalID: 3402377004300155886
+      spriteID: d978b5a9b0c14484dac6c95914f70f44
+      internalID: -333012230
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptWisp_2
+      name: CryptWisp_Idle_2
       rect:
         serializedVersion: 2
-        x: 99
-        y: 157
-        width: 39
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 144
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: af6105d3bd9549d40800000000000000
-      internalID: 5590191835634996986
+      spriteID: 5adc297e36c534a4192f85b4cc03a6dc
+      internalID: -954460989
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptWisp_3
+      name: CryptWisp_Idle_3
       rect:
         serializedVersion: 2
-        x: 147
-        y: 157
-        width: 39
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 144
+        y: 144
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b5faabec4058a2d40800000000000000
-      internalID: 5560402945637003099
+      spriteID: 434aafb5fba7793468e8294d82c7cbdf
+      internalID: 1721109293
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptWisp_4
+      name: CryptWisp_Idle_4
       rect:
         serializedVersion: 2
-        x: 195
-        y: 156
-        width: 39
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 192
+        y: 144
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e99e4ac2fa31b88e0800000000000000
-      internalID: -1690235592058279522
+      spriteID: 471755f98365cc74f850836d4951d2dd
+      internalID: -1462821037
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptWisp_5
+      name: CryptWisp_Idle_5
       rect:
         serializedVersion: 2
-        x: 243
-        y: 154
-        width: 39
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 240
+        y: 144
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a8eedc0a806f39fc0800000000000000
-      internalID: -3489174769363980662
+      spriteID: 285eb94eac8d05f4daee71e3bf1913a5
+      internalID: 955940066
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptWisp_6
+      name: CryptWisp_Attack_0
       rect:
         serializedVersion: 2
-        x: 3
-        y: 106
-        width: 39
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 96
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 41b34177b12881030800000000000000
-      internalID: 3465662967735139092
+      spriteID: e68eb03644c791f46851b9dfeecfd4a2
+      internalID: -302930222
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptWisp_7
+      name: CryptWisp_Attack_1
       rect:
         serializedVersion: 2
-        x: 51
-        y: 106
-        width: 42
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 48
+        y: 96
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 85da4848f208a32c0800000000000000
-      internalID: -4451104340127208104
+      spriteID: ca8ce5449419b24499f282bd87f9b630
+      internalID: 1466316080
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptWisp_8
+      name: CryptWisp_Attack_2
       rect:
         serializedVersion: 2
-        x: 99
-        y: 106
-        width: 43
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 96
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: aa998b6f78d5d0e20800000000000000
-      internalID: 3318411338983184810
+      spriteID: c3055df1ded1e504fa0e50a429cf644b
+      internalID: -1653367096
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptWisp_9
+      name: CryptWisp_Attack_3
       rect:
         serializedVersion: 2
-        x: 147
-        y: 106
-        width: 44
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 144
+        y: 96
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 96431ae05e338d790800000000000000
-      internalID: -7505191720126958487
+      spriteID: 70d3fd33e087fda4f8b67b8fc5db5b55
+      internalID: 422989594
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptWisp_10
+      name: CryptWisp_Attack_4
       rect:
         serializedVersion: 2
-        x: 195
-        y: 106
-        width: 41
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 192
+        y: 96
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 30efb445564a48e00800000000000000
-      internalID: 1046141768569716227
+      spriteID: 1a0b2aac285da9b4db860a2d0e0f55f7
+      internalID: 1916431654
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptWisp_11
+      name: CryptWisp_Attack_5
       rect:
         serializedVersion: 2
-        x: 243
-        y: 106
-        width: 39
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 240
+        y: 96
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 399560d9c12c482c0800000000000000
-      internalID: -4430202705276413549
+      spriteID: 8344a8071394a134da2542bcd496499e
+      internalID: 291714005
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptWisp_12
+      name: CryptWisp_Hurt_0
       rect:
         serializedVersion: 2
-        x: 1
-        y: 58
-        width: 39
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 48
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 27823ed5cf8063360800000000000000
-      internalID: 7148911338497190002
+      spriteID: 2b69e17bc70c7b345881ada25d60ece4
+      internalID: 2005758058
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptWisp_13
+      name: CryptWisp_Hurt_1
       rect:
         serializedVersion: 2
-        x: 3
-        y: 10
-        width: 39
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 48
+        y: 48
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b95466a23e0ca2b00800000000000000
-      internalID: 804667565340509595
+      spriteID: 061b112158f2d8c46bcc1e3b27e2490c
+      internalID: -31852583
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptWisp_14
+      name: CryptWisp_Hurt_2
       rect:
         serializedVersion: 2
-        x: 49
-        y: 58
-        width: 39
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 48
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f6386c6dd71910a50800000000000000
-      internalID: 6485624908050498415
+      spriteID: 976162f1134439f42bf9309053600674
+      internalID: 1896064651
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptWisp_15
+      name: CryptWisp_Hurt_3
       rect:
         serializedVersion: 2
-        x: 51
-        y: 10
-        width: 39
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 144
+        y: 48
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ede5ece9d63a1ff20800000000000000
-      internalID: 3454722080380968670
+      spriteID: 373491e4e6238144ba9cf56d0c013608
+      internalID: 1400382902
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptWisp_16
+      name: CryptWisp_Hurt_4
       rect:
         serializedVersion: 2
-        x: 97
-        y: 58
-        width: 39
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 192
+        y: 48
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 29a66db5093bfc6c0800000000000000
-      internalID: -4120877701423273326
+      spriteID: 5331c1ba35fef9a4399bc2ce828dedbb
+      internalID: -2146404611
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptWisp_17
+      name: CryptWisp_Hurt_5
       rect:
         serializedVersion: 2
-        x: 99
-        y: 10
-        width: 62
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 240
+        y: 48
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 039997d9ed7a1a6e0800000000000000
-      internalID: -1827995399169140432
+      spriteID: 5bc9942b26e1deb4e9914645cd8a6b9f
+      internalID: -1316278583
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptWisp_18
+      name: CryptWisp_Dead_0
       rect:
         serializedVersion: 2
-        x: 147
-        y: 58
-        width: 39
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d0e181799af7ede90800000000000000
-      internalID: -6999016404526031347
+      spriteID: 92e93e1efdc1f234293bea73e0e2842f
+      internalID: 488332830
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptWisp_19
+      name: CryptWisp_Dead_1
       rect:
         serializedVersion: 2
-        x: 177
-        y: 13
-        width: 57
-        height: 75
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 48
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 860692828beaa5a50800000000000000
-      internalID: 6510708317288489064
+      spriteID: 34680897321ee9e4f9edb8c4bbf2a445
+      internalID: -627031724
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptWisp_20
+      name: CryptWisp_Dead_2
       rect:
         serializedVersion: 2
-        x: 243
-        y: 12
-        width: 40
-        height: 76
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3c04b39b81395d520800000000000000
-      internalID: 2726246883838869699
+      spriteID: 7470d377c694f9942be44a2543753072
+      internalID: -853573295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CryptWisp_Dead_3
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a226aa707671c742a8160ef92496f92
+      internalID: 1568491232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CryptWisp_Dead_4
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 219b2568017337d4bb167e5dc2470094
+      internalID: -1653472039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CryptWisp_Dead_5
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad9430470a07c014db5e33e4a96120ec
+      internalID: 71097169
       vertices: []
       indices: 
       edges: []
@@ -625,7 +691,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: a38892e740161744e947d15f3607b0ae
     internalID: 0
     vertices: []
     indices: 
@@ -635,27 +701,30 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      CryptWisp_0: 239040472728134080
-      CryptWisp_1: 3402377004300155886
-      CryptWisp_10: 1046141768569716227
-      CryptWisp_11: -4430202705276413549
-      CryptWisp_12: 7148911338497190002
-      CryptWisp_13: 804667565340509595
-      CryptWisp_14: 6485624908050498415
-      CryptWisp_15: 3454722080380968670
-      CryptWisp_16: -4120877701423273326
-      CryptWisp_17: -1827995399169140432
-      CryptWisp_18: -6999016404526031347
-      CryptWisp_19: 6510708317288489064
-      CryptWisp_2: 5590191835634996986
-      CryptWisp_20: 2726246883838869699
-      CryptWisp_3: 5560402945637003099
-      CryptWisp_4: -1690235592058279522
-      CryptWisp_5: -3489174769363980662
-      CryptWisp_6: 3465662967735139092
-      CryptWisp_7: -4451104340127208104
-      CryptWisp_8: 3318411338983184810
-      CryptWisp_9: -7505191720126958487
+      CryptWisp_Attack_0: -302930222
+      CryptWisp_Attack_1: 1466316080
+      CryptWisp_Attack_2: -1653367096
+      CryptWisp_Attack_3: 422989594
+      CryptWisp_Attack_4: 1916431654
+      CryptWisp_Attack_5: 291714005
+      CryptWisp_Dead_0: 488332830
+      CryptWisp_Dead_1: -627031724
+      CryptWisp_Dead_2: -853573295
+      CryptWisp_Dead_3: 1568491232
+      CryptWisp_Dead_4: -1653472039
+      CryptWisp_Dead_5: 71097169
+      CryptWisp_Hurt_0: 2005758058
+      CryptWisp_Hurt_1: -31852583
+      CryptWisp_Hurt_2: 1896064651
+      CryptWisp_Hurt_3: 1400382902
+      CryptWisp_Hurt_4: -2146404611
+      CryptWisp_Hurt_5: -1316278583
+      CryptWisp_Idle_0: 514720731
+      CryptWisp_Idle_1: -333012230
+      CryptWisp_Idle_2: -954460989
+      CryptWisp_Idle_3: 1721109293
+      CryptWisp_Idle_4: -1462821037
+      CryptWisp_Idle_5: 955940066
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

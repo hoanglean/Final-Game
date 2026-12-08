@@ -106,7 +106,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -120,7 +120,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 21
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -144,7 +144,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -169,529 +169,529 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: CryptGatekeeper_0
+      name: CryptGatekeeper_Idle_0
       rect:
         serializedVersion: 2
-        x: 7
-        y: 148
-        width: 34
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 144
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 99a53ebaaee3ee970800000000000000
-      internalID: 8786029100673489561
+      spriteID: 6d0ad7c454df8d842bc274cf32edc138
+      internalID: -1406896214
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptGatekeeper_1
+      name: CryptGatekeeper_Idle_1
       rect:
         serializedVersion: 2
-        x: 55
-        y: 148
-        width: 34
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 48
+        y: 144
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: aba358864744d3520800000000000000
-      internalID: 2683376219743140538
+      spriteID: 499bd5d3fa75d0940a9a9bc4564a03df
+      internalID: 566600998
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptGatekeeper_2
+      name: CryptGatekeeper_Idle_2
       rect:
         serializedVersion: 2
-        x: 103
-        y: 149
-        width: 34
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 144
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2050a961153d9ef80800000000000000
-      internalID: -8076692111487269630
+      spriteID: 42fbd808378576b4da1cd3e69835b7d6
+      internalID: -1416643113
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptGatekeeper_3
+      name: CryptGatekeeper_Idle_3
       rect:
         serializedVersion: 2
-        x: 151
-        y: 149
-        width: 34
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 144
+        y: 144
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f68f9ce4ed9899f30800000000000000
-      internalID: 4582845683723794543
+      spriteID: afb4f04fa2be4af46a11b602ce202b95
+      internalID: -393676438
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptGatekeeper_4
+      name: CryptGatekeeper_Idle_4
       rect:
         serializedVersion: 2
-        x: 199
-        y: 148
-        width: 34
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 192
+        y: 144
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 163f3a21bf692f580800000000000000
-      internalID: -8794801117207465119
+      spriteID: e49e081c181619c47a5911a2f12f19cc
+      internalID: -545864925
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptGatekeeper_5
+      name: CryptGatekeeper_Idle_5
       rect:
         serializedVersion: 2
-        x: 247
-        y: 148
-        width: 34
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 240
+        y: 144
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1e7ddff24eef7a460800000000000000
-      internalID: 7253045980914636769
+      spriteID: 020d3acd23861834082ea9f13db05da8
+      internalID: -170856399
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptGatekeeper_6
+      name: CryptGatekeeper_Attack_0
       rect:
         serializedVersion: 2
-        x: 7
-        y: 100
-        width: 34
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 96
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0f0a68a034fefd0b0800000000000000
-      internalID: -5701575532009316112
+      spriteID: 1b88186ccf8902b4197bff05d0063f6a
+      internalID: 2084700897
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptGatekeeper_7
+      name: CryptGatekeeper_Attack_1
       rect:
         serializedVersion: 2
-        x: 55
-        y: 100
-        width: 41
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 48
+        y: 96
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f0c136d35b0a4a9a0800000000000000
-      internalID: -6222672084839752689
+      spriteID: 320217fae17a2db4296dee5c405c5517
+      internalID: 926515759
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptGatekeeper_8
+      name: CryptGatekeeper_Attack_2
       rect:
         serializedVersion: 2
-        x: 103
-        y: 100
-        width: 41
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 96
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9ea67d6f79d29ab30800000000000000
-      internalID: 4299017450006473449
+      spriteID: 4f2cef6fff838544f9c95078103ef9ca
+      internalID: -316818751
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptGatekeeper_9
+      name: CryptGatekeeper_Attack_3
       rect:
         serializedVersion: 2
-        x: 151
-        y: 100
-        width: 41
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 144
+        y: 96
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 56036d62475631470800000000000000
-      internalID: 8364140482499326053
+      spriteID: 33beeed55fb85fc4fbe3b22f92999669
+      internalID: -1670563928
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptGatekeeper_10
+      name: CryptGatekeeper_Attack_4
       rect:
         serializedVersion: 2
-        x: 199
-        y: 100
-        width: 34
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 192
+        y: 96
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: edfbdb73cd9d08520800000000000000
-      internalID: 2702399316273512414
+      spriteID: ab05dbd0be291ea43b446b9ff02ee1df
+      internalID: -1383668111
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptGatekeeper_11
+      name: CryptGatekeeper_Attack_5
       rect:
         serializedVersion: 2
-        x: 247
-        y: 100
-        width: 34
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 240
+        y: 96
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4d8071bba286b9250800000000000000
-      internalID: 5952465865237006548
+      spriteID: b04362b0148bd00409718af5f132c4a6
+      internalID: 1745747761
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptGatekeeper_12
+      name: CryptGatekeeper_Hurt_0
       rect:
         serializedVersion: 2
-        x: 5
-        y: 52
-        width: 34
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 48
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8ff83f92089e9a1d0800000000000000
-      internalID: -3338880912049598472
+      spriteID: 087a1d2e314ed504f90439427d98ca4e
+      internalID: -953525089
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptGatekeeper_13
+      name: CryptGatekeeper_Hurt_1
       rect:
         serializedVersion: 2
-        x: 53
-        y: 52
-        width: 34
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 48
+        y: 48
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 36c4ce6d1b7710be0800000000000000
-      internalID: -1512796394121048989
+      spriteID: 7c9006891346d1f4d8b8d110522f49c0
+      internalID: 1657566662
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptGatekeeper_14
+      name: CryptGatekeeper_Hurt_2
       rect:
         serializedVersion: 2
-        x: 101
-        y: 52
-        width: 34
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 48
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 88c1c70b851efdec0800000000000000
-      internalID: -3539863011055625080
+      spriteID: 1f83e6c1baac5444183bad80f8c3b5ea
+      internalID: -251047908
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptGatekeeper_15
+      name: CryptGatekeeper_Hurt_3
       rect:
         serializedVersion: 2
-        x: 151
-        y: 52
-        width: 34
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 144
+        y: 48
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: af194a357878cb080800000000000000
-      internalID: -9170305725939543558
+      spriteID: 10ad09eb24d284f458edabc9b66c6d34
+      internalID: 1284666021
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptGatekeeper_16
+      name: CryptGatekeeper_Hurt_4
       rect:
         serializedVersion: 2
-        x: 199
-        y: 52
-        width: 34
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 192
+        y: 48
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 46af046a5d9c63bc0800000000000000
-      internalID: -3803630915813311900
+      spriteID: b422ef600dbd1af4ca1c661ed4ee247b
+      internalID: -1419664898
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptGatekeeper_17
+      name: CryptGatekeeper_Hurt_5
       rect:
         serializedVersion: 2
-        x: 247
-        y: 52
-        width: 34
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 240
+        y: 48
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 58349c1d359a6f810800000000000000
-      internalID: 1798811278648099717
+      spriteID: d65c10fd708b64a47a858a3351beee49
+      internalID: -462324152
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptGatekeeper_18
+      name: CryptGatekeeper_Dead_0
       rect:
         serializedVersion: 2
-        x: 7
-        y: 4
-        width: 34
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 704be0490c9671790800000000000000
-      internalID: -7559457173679459321
+      spriteID: e5d83827a14789d4aa698de5c5e1a31e
+      internalID: -1746823534
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptGatekeeper_19
+      name: CryptGatekeeper_Dead_1
       rect:
         serializedVersion: 2
-        x: 55
-        y: 4
-        width: 34
-        height: 32
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 48
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: cf6a8339324ecf2a0800000000000000
-      internalID: -6702231303989188868
+      spriteID: 72ba53005496f5e4094f51183fc35cee
+      internalID: -106992435
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptGatekeeper_20
+      name: CryptGatekeeper_Dead_2
       rect:
         serializedVersion: 2
-        x: 103
-        y: 4
-        width: 34
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ab92c392420884a30800000000000000
-      internalID: 4199747545321974202
+      spriteID: dc68910c333f4fa40818ffd9c595c2ab
+      internalID: 2054588470
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptGatekeeper_21
+      name: CryptGatekeeper_Dead_3
       rect:
         serializedVersion: 2
-        x: 150
-        y: 3
-        width: 38
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 144
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9d537498e3e416640800000000000000
-      internalID: 5071420685893973465
+      spriteID: 1ab03a35e7273334fb7cc178d92f25e8
+      internalID: 518097525
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptGatekeeper_22
+      name: CryptGatekeeper_Dead_4
       rect:
         serializedVersion: 2
-        x: 198
-        y: 3
-        width: 38
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 192
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d10a86ac303c51600800000000000000
-      internalID: 438470959786663965
+      spriteID: 8852f3778a4e76446ba39a009688ba2a
+      internalID: 461531415
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CryptGatekeeper_23
+      name: CryptGatekeeper_Dead_5
       rect:
         serializedVersion: 2
-        x: 246
-        y: 3
-        width: 38
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 240
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6fddd58a7bcfef080800000000000000
-      internalID: -9151599527036330506
+      spriteID: c8c039cda26af574c95e2b16abdff511
+      internalID: 1947314688
       vertices: []
       indices: 
       edges: []
@@ -700,7 +700,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 1d07bba968d97d349a23bbd97b131671
     internalID: 0
     vertices: []
     indices: 
@@ -710,30 +710,30 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      CryptGatekeeper_0: 8786029100673489561
-      CryptGatekeeper_1: 2683376219743140538
-      CryptGatekeeper_10: 2702399316273512414
-      CryptGatekeeper_11: 5952465865237006548
-      CryptGatekeeper_12: -3338880912049598472
-      CryptGatekeeper_13: -1512796394121048989
-      CryptGatekeeper_14: -3539863011055625080
-      CryptGatekeeper_15: -9170305725939543558
-      CryptGatekeeper_16: -3803630915813311900
-      CryptGatekeeper_17: 1798811278648099717
-      CryptGatekeeper_18: -7559457173679459321
-      CryptGatekeeper_19: -6702231303989188868
-      CryptGatekeeper_2: -8076692111487269630
-      CryptGatekeeper_20: 4199747545321974202
-      CryptGatekeeper_21: 5071420685893973465
-      CryptGatekeeper_22: 438470959786663965
-      CryptGatekeeper_23: -9151599527036330506
-      CryptGatekeeper_3: 4582845683723794543
-      CryptGatekeeper_4: -8794801117207465119
-      CryptGatekeeper_5: 7253045980914636769
-      CryptGatekeeper_6: -5701575532009316112
-      CryptGatekeeper_7: -6222672084839752689
-      CryptGatekeeper_8: 4299017450006473449
-      CryptGatekeeper_9: 8364140482499326053
+      CryptGatekeeper_Attack_0: 2084700897
+      CryptGatekeeper_Attack_1: 926515759
+      CryptGatekeeper_Attack_2: -316818751
+      CryptGatekeeper_Attack_3: -1670563928
+      CryptGatekeeper_Attack_4: -1383668111
+      CryptGatekeeper_Attack_5: 1745747761
+      CryptGatekeeper_Dead_0: -1746823534
+      CryptGatekeeper_Dead_1: -106992435
+      CryptGatekeeper_Dead_2: 2054588470
+      CryptGatekeeper_Dead_3: 518097525
+      CryptGatekeeper_Dead_4: 461531415
+      CryptGatekeeper_Dead_5: 1947314688
+      CryptGatekeeper_Hurt_0: -953525089
+      CryptGatekeeper_Hurt_1: 1657566662
+      CryptGatekeeper_Hurt_2: -251047908
+      CryptGatekeeper_Hurt_3: 1284666021
+      CryptGatekeeper_Hurt_4: -1419664898
+      CryptGatekeeper_Hurt_5: -462324152
+      CryptGatekeeper_Idle_0: -1406896214
+      CryptGatekeeper_Idle_1: 566600998
+      CryptGatekeeper_Idle_2: -1416643113
+      CryptGatekeeper_Idle_3: -393676438
+      CryptGatekeeper_Idle_4: -545864925
+      CryptGatekeeper_Idle_5: -170856399
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

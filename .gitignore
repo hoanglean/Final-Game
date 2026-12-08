@@ -11,6 +11,10 @@
 /MemoryCaptures/
 /Recordings/
 
+# Local music licensed for use in the game
+/Assets/Sound/Resources/
+/Assets/Sound/Resources.meta
+
 # IDE and local settings
 /.vs/
 /.idea/

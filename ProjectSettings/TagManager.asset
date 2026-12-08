@@ -6,6 +6,9 @@ TagManager:
   tags:
   - PlayerSword
   - Enemy
+  - Player
+  - JakeShield
+  - JakeBridge
   layers:
   - Default
   - TransparentFX
@@ -22,7 +25,7 @@ TagManager:
   - Decor
   - Foreground
   - PlayerSword
-  - 
+  - JakeShield
   - 
   - 
   - 

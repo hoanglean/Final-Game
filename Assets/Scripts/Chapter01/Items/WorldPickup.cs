@@ -31,14 +31,14 @@ namespace OooAdventure
         {
             if (other.GetComponent<FinnController>() == null || !Level01Game.Instance.IsPlaying) return;
             var game = Level01Game.Instance;
-            if (kind == Kind.Hazard) { game.player.TakeDamage(100, transform.position); return; }
+            if (kind == Kind.Hazard) { game.player.TakeDamage(100, transform.position, true); return; }
             if (activated) return;
             if (kind == Kind.ClockShard)
             { activated = true; game.CollectShard(); Destroy(gameObject); }
             else if (kind == Kind.Healing)  
             {
                 if (game.player.Health == game.player.maxHealth) return;
-                activated = true; game.player.Heal(25); game.PlayTone(800, .1f); Destroy(gameObject);
+                activated = true; game.player.Heal(25); game.PlayHealingSound(); Destroy(gameObject);
             }
         }
     }

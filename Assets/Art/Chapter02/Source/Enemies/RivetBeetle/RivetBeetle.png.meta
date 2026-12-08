@@ -1,0 +1,781 @@
+fileFormatVersion: 2
+guid: 6dcb4dd55e2777744ac49021134ccac0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5562582328358484125
+    second: RivetBeetle_0
+  - first:
+      213: 2749771457837560160
+    second: RivetBeetle_1
+  - first:
+      213: -504182838633770200
+    second: RivetBeetle_2
+  - first:
+      213: 1683771711653689137
+    second: RivetBeetle_3
+  - first:
+      213: 811602856511382899
+    second: RivetBeetle_4
+  - first:
+      213: -6596443424026320014
+    second: RivetBeetle_5
+  - first:
+      213: -1785382339786579150
+    second: RivetBeetle_6
+  - first:
+      213: 3331650479456228563
+    second: RivetBeetle_7
+  - first:
+      213: -6090437328852872420
+    second: RivetBeetle_8
+  - first:
+      213: 8594242227461688890
+    second: RivetBeetle_9
+  - first:
+      213: -7927838538847757569
+    second: RivetBeetle_10
+  - first:
+      213: -1882028311088316612
+    second: RivetBeetle_11
+  - first:
+      213: -3048602627179257345
+    second: RivetBeetle_12
+  - first:
+      213: 8010487577091183776
+    second: RivetBeetle_13
+  - first:
+      213: -7327243410044004765
+    second: RivetBeetle_14
+  - first:
+      213: 5877157687243942978
+    second: RivetBeetle_15
+  - first:
+      213: -2486959730995262540
+    second: RivetBeetle_16
+  - first:
+      213: 7821898083982133722
+    second: RivetBeetle_17
+  - first:
+      213: -3509441540938567414
+    second: RivetBeetle_18
+  - first:
+      213: -8600137534618396913
+    second: RivetBeetle_19
+  - first:
+      213: 7521765979733943476
+    second: RivetBeetle_20
+  - first:
+      213: -5697121115633655877
+    second: RivetBeetle_21
+  - first:
+      213: 7733252715880673632
+    second: RivetBeetle_22
+  - first:
+      213: -7294686718043134404
+    second: RivetBeetle_23
+  - first:
+      213: -1199035215087433866
+    second: RivetBeetle_24
+  - first:
+      213: 460650989522266949
+    second: RivetBeetle_25
+  - first:
+      213: 956013058321619300
+    second: RivetBeetle_26
+  - first:
+      213: 2522556732265479396
+    second: RivetBeetle_27
+  - first:
+      213: -3198829277418930205
+    second: RivetBeetle_28
+  - first:
+      213: 2752594635144633380
+    second: RivetBeetle_29
+  - first:
+      213: -4625837485490745839
+    second: RivetBeetle_30
+  - first:
+      213: -7979027754887720462
+    second: RivetBeetle_31
+  - first:
+      213: -3535585166161843745
+    second: RivetBeetle_32
+  - first:
+      213: -7882335090038059030
+    second: RivetBeetle_33
+  - first:
+      213: -4326300960092658509
+    second: RivetBeetle_34
+  - first:
+      213: -6684224735238043236
+    second: RivetBeetle_35
+  - first:
+      213: -2384913856839070910
+    second: RivetBeetle_36
+  - first:
+      213: 8318887908425098017
+    second: RivetBeetle_37
+  - first:
+      213: -7595696882198888112
+    second: RivetBeetle_38
+  - first:
+      213: -3362979947786022317
+    second: RivetBeetle_39
+  - first:
+      213: 4627975044853032271
+    second: RivetBeetle_40
+  - first:
+      213: -2677473294784516791
+    second: RivetBeetle_41
+  - first:
+      213: -7623617259677894112
+    second: RivetBeetle_42
+  - first:
+      213: -6868155278720857076
+    second: RivetBeetle_43
+  - first:
+      213: 4982379706262471792
+    second: RivetBeetle_44
+  - first:
+      213: 2968853281306245046
+    second: RivetBeetle_45
+  - first:
+      213: -5467680078626975242
+    second: RivetBeetle_46
+  - first:
+      213: -8833207982810240140
+    second: RivetBeetle_47
+  - first:
+      213: 5115854236907872535
+    second: RivetBeetle_48
+  - first:
+      213: 1472230222057847807
+    second: RivetBeetle_49
+  - first:
+      213: 4155920160764663665
+    second: RivetBeetle_50
+  - first:
+      213: 5441988551395559364
+    second: RivetBeetle_51
+  - first:
+      213: 2526237054673260427
+    second: RivetBeetle_52
+  - first:
+      213: -1991669898068798436
+    second: RivetBeetle_53
+  - first:
+      213: 4421067253550361817
+    second: RivetBeetle_54
+  - first:
+      213: -6938243411793525741
+    second: RivetBeetle_55
+  - first:
+      213: 674393092518716927
+    second: RivetBeetle_56
+  - first:
+      213: -5952317617873999112
+    second: RivetBeetle_57
+  - first:
+      213: 3307408586139670972
+    second: RivetBeetle_58
+  - first:
+      213: -2854599165588342574
+    second: RivetBeetle_59
+  - first:
+      213: 4070357031993267339
+    second: RivetBeetle_60
+  - first:
+      213: -2981334336653097283
+    second: RivetBeetle_61
+  - first:
+      213: -8153101008270943356
+    second: RivetBeetle_62
+  - first:
+      213: -7203636552665610595
+    second: RivetBeetle_63
+  - first:
+      213: 209640543576454005
+    second: RivetBeetle_64
+  - first:
+      213: 415959187029603101
+    second: RivetBeetle_65
+  - first:
+      213: 7680750073022714734
+    second: RivetBeetle_66
+  - first:
+      213: -6580789273874888795
+    second: RivetBeetle_67
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RivetBeetle_Idle_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 426bfa076761575479263e816beb97c8
+      internalID: 808506111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RivetBeetle_Idle_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc96fc460bc160847818d2f147d02698
+      internalID: 1923441867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RivetBeetle_Idle_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf1df57e73190a145a7303f9f4ca3596
+      internalID: 1733388957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RivetBeetle_Idle_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46a0fe700f32cfd4ab3fa93de62ff555
+      internalID: -1941579464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RivetBeetle_Run_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7050885f3e8203449a02f778ccd0705e
+      internalID: -1768323599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RivetBeetle_Run_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78ea87c0fd4c6e142b27564c059d9c16
+      internalID: 472903454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RivetBeetle_Run_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31c7ecdbdd7dd7349a5ccc05262c522d
+      internalID: -1640588435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RivetBeetle_Run_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3461817162e67546baf65f1c7018f62
+      internalID: -1378117067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RivetBeetle_Attack_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18c6176cf85474245ae97cd42e69eb3b
+      internalID: 2127241041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RivetBeetle_Attack_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8eea86d5c592c546bf14a2aa8541cac
+      internalID: -541864686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RivetBeetle_Attack_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c31ef40c94765d04282d0e7e1ea514f9
+      internalID: -154065978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RivetBeetle_Attack_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b766dd4bb8de5446a49dc2632fecc7b
+      internalID: 2134211011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RivetBeetle_Hurt_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50993818a42302347b4bf602d116f1cc
+      internalID: 2125507269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RivetBeetle_Hurt_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77aed7646de7a7144b0ff55eb1cff7f0
+      internalID: 499868338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RivetBeetle_Hurt_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ea8909812da6a344b96853118ce9060
+      internalID: 1072941103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RivetBeetle_Hurt_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cad0a30e70008fb4d9bd250cd5f24e6c
+      internalID: 215593383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RivetBeetle_Dead_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2208192b122587d42b72c380c3f21390
+      internalID: 801733557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RivetBeetle_Dead_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e580d2b40e562f74891545d595006276
+      internalID: -1992801881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RivetBeetle_Dead_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2381af029979dda418190d3b57df762b
+      internalID: -695736821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RivetBeetle_Dead_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1596459d0b44ad46a37baf9feb49c20
+      internalID: -1843357154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 40a4552a1d400914eb442cf895ffdb05
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      RivetBeetle_Attack_0: 2127241041
+      RivetBeetle_Attack_1: -541864686
+      RivetBeetle_Attack_2: -154065978
+      RivetBeetle_Attack_3: 2134211011
+      RivetBeetle_Dead_0: 801733557
+      RivetBeetle_Dead_1: -1992801881
+      RivetBeetle_Dead_2: -695736821
+      RivetBeetle_Dead_3: -1843357154
+      RivetBeetle_Hurt_0: 2125507269
+      RivetBeetle_Hurt_1: 499868338
+      RivetBeetle_Hurt_2: 1072941103
+      RivetBeetle_Hurt_3: 215593383
+      RivetBeetle_Idle_0: 808506111
+      RivetBeetle_Idle_1: 1923441867
+      RivetBeetle_Idle_2: 1733388957
+      RivetBeetle_Idle_3: -1941579464
+      RivetBeetle_Run_0: -1768323599
+      RivetBeetle_Run_1: 472903454
+      RivetBeetle_Run_2: -1640588435
+      RivetBeetle_Run_3: -1378117067
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

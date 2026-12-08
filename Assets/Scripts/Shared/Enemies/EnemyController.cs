@@ -28,12 +28,17 @@ namespace OooAdventure
         public bool Active { get; private set; }
         Rigidbody2D body;
         Collider2D bodyCollider;
+        AnimationAudio attackAudio;
         int health, direction = -1;
         Vector2 origin;
         float nextAttack, actionUntil, hurtUntil;
 
         void Awake()
-        { body = GetComponent<Rigidbody2D>(); bodyCollider = GetComponent<Collider2D>(); health = maxHealth; origin = body.position; SetVisible(image != null && image.isVisible); }
+        {
+            body = GetComponent<Rigidbody2D>(); bodyCollider = GetComponent<Collider2D>(); health = maxHealth; origin = body.position;
+            if (animator && !Flies && kind != Kind.CombatBoss) attackAudio = animator.GetComponent<AnimationAudio>();
+            SetVisible(image != null && image.isVisible);
+        }
         public void SetVisible(bool visible)
         {
             Active = visible && !IsDead;
@@ -98,6 +103,7 @@ namespace OooAdventure
 
         IEnumerator MeleeAttack(FinnController player)
         {
+            if (attackAudio) attackAudio.IsRangedAttack = false;
             const float attackDuration = .9f;
             nextAttack = Time.time + Mathf.Max(attackDuration, attackCooldown);
             actionUntil = Time.time + attackDuration;
@@ -121,6 +127,7 @@ namespace OooAdventure
 
         IEnumerator Fire()
         {
+            if (attackAudio) attackAudio.IsRangedAttack = true;
             nextAttack = Time.time + shotCooldown;
             actionUntil = Time.time + Mathf.Max(.7f, shotWindup + .2f); body.linearVelocityX = 0;
             animator.SetTrigger(kind == Kind.CombatBoss ? "Shoot" : "Atk");

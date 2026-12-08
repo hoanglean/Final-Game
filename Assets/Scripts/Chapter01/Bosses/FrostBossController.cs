@@ -12,12 +12,14 @@ namespace OooAdventure
         public IceProjectile projectilePrefab;
         public IcePillarHazard pillarPrefab;
         public BoxCollider2D dashHitbox;
+        [SerializeField] AudioClip volleySound, pillarsSound, dashSound;
         public float leftLimit = -10.3f, rightLimit = 10.3f;
         public int Health { get; private set; }
         public bool IsDead => Health <= 0;
         public int Phase => Health <= maxHealth / 2 ? 2 : 1;
         public string CurrentAttack { get; private set; } = "Rest";
         Rigidbody2D body;
+        AnimationAudio skillAudio;
         BossArenaGame game;
         float flashUntil;
         bool enraged;
@@ -26,7 +28,21 @@ namespace OooAdventure
         void Awake()
         {
             body = GetComponent<Rigidbody2D>(); Health = maxHealth;
+            if (animator) skillAudio = animator.GetComponent<AnimationAudio>();
             dashHitbox.enabled = false;
+        }
+
+        public void PlaySkillSound()
+        {
+            if (!skillAudio || IsDead) return;
+            var clip = CurrentAttack switch
+            {
+                "Volley" => volleySound,
+                "Pillars" => pillarsSound,
+                "Dash" => dashSound,
+                _ => null
+            };
+            skillAudio.PlayAnimationSound(clip);
         }
         IEnumerator Start()
         {

@@ -106,7 +106,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -120,7 +120,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 20
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -144,7 +144,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -169,529 +169,529 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: FactoryGatekeeper_0
+      name: FactoryGatekeeper_Idle_0
       rect:
         serializedVersion: 2
-        x: 4
-        y: 148
-        width: 40
-        height: 38
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 144
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 75c7bb9fe99127a40800000000000000
-      internalID: 5364378276737023063
+      spriteID: 7361eb235d2aa7741bf104ac50a39818
+      internalID: 2026995406
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: FactoryGatekeeper_1
+      name: FactoryGatekeeper_Idle_1
       rect:
         serializedVersion: 2
-        x: 52
-        y: 148
-        width: 40
-        height: 38
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 48
+        y: 144
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 61aed90ae00dbb670800000000000000
-      internalID: 8555660678363212310
+      spriteID: db91a6d6a3be03141833a99206e0f32f
+      internalID: 721317230
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: FactoryGatekeeper_2
+      name: FactoryGatekeeper_Idle_2
       rect:
         serializedVersion: 2
-        x: 100
-        y: 148
-        width: 40
-        height: 39
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 144
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 55b46bf1db4972720800000000000000
-      internalID: 2821387231572675413
+      spriteID: 1797bbadb4cd44d41a1602e182f92048
+      internalID: 112761211
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: FactoryGatekeeper_3
+      name: FactoryGatekeeper_Idle_3
       rect:
         serializedVersion: 2
-        x: 148
-        y: 148
-        width: 40
-        height: 39
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 144
+        y: 144
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 81ac050c91cd30ca0800000000000000
-      internalID: -6051751471097001448
+      spriteID: 97f1659f99c37c04792e3de7be86d7b9
+      internalID: 2082707892
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: FactoryGatekeeper_4
+      name: FactoryGatekeeper_Idle_4
       rect:
         serializedVersion: 2
-        x: 196
-        y: 148
-        width: 40
-        height: 38
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 192
+        y: 144
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6e9b9a16f5f2f3160800000000000000
-      internalID: 7007371631918692838
+      spriteID: d853476acc5b6a74a96a0a920756ce29
+      internalID: 861506063
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: FactoryGatekeeper_5
+      name: FactoryGatekeeper_Idle_5
       rect:
         serializedVersion: 2
-        x: 244
-        y: 148
-        width: 40
-        height: 38
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 240
+        y: 144
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9e3396c271707b530800000000000000
-      internalID: 3870570200858964969
+      spriteID: d2b0e4d2fd1a208468da95c051e72d95
+      internalID: -1360400467
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: FactoryGatekeeper_6
+      name: FactoryGatekeeper_Attack_0
       rect:
         serializedVersion: 2
-        x: 4
-        y: 100
-        width: 41
-        height: 38
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 96
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 916c6ebb6e2f8e410800000000000000
-      internalID: 1506721148164294169
+      spriteID: af5746f5fcb3c484b9c7f8d66e06dc81
+      internalID: -380576068
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: FactoryGatekeeper_7
+      name: FactoryGatekeeper_Attack_1
       rect:
         serializedVersion: 2
-        x: 52
-        y: 100
-        width: 44
-        height: 38
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 48
+        y: 96
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9627669666d188dc0800000000000000
-      internalID: -3636624373409484183
+      spriteID: 9bea75f8b14880d41a61f5110e1878f5
+      internalID: -790114053
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: FactoryGatekeeper_8
+      name: FactoryGatekeeper_Attack_2
       rect:
         serializedVersion: 2
-        x: 100
-        y: 100
-        width: 44
-        height: 38
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 96
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ea71578bdfe08bc60800000000000000
-      internalID: 7834028034695174062
+      spriteID: 5c3a1623465e10944a14562ed63d3c82
+      internalID: 2122716204
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: FactoryGatekeeper_9
+      name: FactoryGatekeeper_Attack_3
       rect:
         serializedVersion: 2
-        x: 148
-        y: 100
-        width: 44
-        height: 38
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 144
+        y: 96
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b89fb01cf71da1f60800000000000000
-      internalID: 8005941634234317195
+      spriteID: ec5713bc47b134747bf2eafb9ed92139
+      internalID: 1665898656
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: FactoryGatekeeper_10
+      name: FactoryGatekeeper_Attack_4
       rect:
         serializedVersion: 2
-        x: 196
-        y: 100
-        width: 40
-        height: 38
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 192
+        y: 96
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0840522db3059ccb0800000000000000
-      internalID: -4843251706401323904
+      spriteID: 63896fa53fa750f49850669a7c94dd88
+      internalID: -18181721
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: FactoryGatekeeper_11
+      name: FactoryGatekeeper_Attack_5
       rect:
         serializedVersion: 2
-        x: 244
-        y: 100
-        width: 40
-        height: 38
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 240
+        y: 96
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d00929e51ffc52370800000000000000
-      internalID: 8297266524080738317
+      spriteID: 12b75490b2e467a4195ed3a3629a3f46
+      internalID: 656646389
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: FactoryGatekeeper_12
+      name: FactoryGatekeeper_Hurt_0
       rect:
         serializedVersion: 2
-        x: 4
-        y: 52
-        width: 38
-        height: 38
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 48
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 28a57f22a109e29b0800000000000000
-      internalID: -5102982885834007934
+      spriteID: 61a7f58e647fc6b499325a3076beee37
+      internalID: -498453622
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: FactoryGatekeeper_13
+      name: FactoryGatekeeper_Hurt_1
       rect:
         serializedVersion: 2
-        x: 52
-        y: 52
-        width: 38
-        height: 38
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 48
+        y: 48
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d1f3bc36781edf790800000000000000
-      internalID: -7494586233263538403
+      spriteID: 86da8a83ae7969d43950bb3aa90cdc4e
+      internalID: 902685583
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: FactoryGatekeeper_14
+      name: FactoryGatekeeper_Hurt_2
       rect:
         serializedVersion: 2
-        x: 100
-        y: 52
-        width: 38
-        height: 38
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 48
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7a5940f62fae40f70800000000000000
-      internalID: 9152698669689247143
+      spriteID: 19d7336e35021d440b7d6fc3d2c76c77
+      internalID: 408433123
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: FactoryGatekeeper_15
+      name: FactoryGatekeeper_Hurt_3
       rect:
         serializedVersion: 2
-        x: 148
-        y: 52
-        width: 40
-        height: 38
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 144
+        y: 48
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e47d45aee79fdd640800000000000000
-      internalID: 5106511876000634702
+      spriteID: bc75d471fdbe423419a3adae92fc6d1a
+      internalID: 1007634404
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: FactoryGatekeeper_16
+      name: FactoryGatekeeper_Hurt_4
       rect:
         serializedVersion: 2
-        x: 196
-        y: 52
-        width: 40
-        height: 38
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 192
+        y: 48
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 224eaf4eb626de690800000000000000
-      internalID: -7571287182997265374
+      spriteID: ba383aa37b75deb478f8a1ffdf0e210e
+      internalID: -2034690482
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: FactoryGatekeeper_17
+      name: FactoryGatekeeper_Hurt_5
       rect:
         serializedVersion: 2
-        x: 244
-        y: 52
-        width: 40
-        height: 38
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 240
+        y: 48
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 95609e016228ef320800000000000000
-      internalID: 2593653535416059481
+      spriteID: 8a874ea3f01bc6c44b218ced5ec3362f
+      internalID: -1667570106
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: FactoryGatekeeper_18
+      name: FactoryGatekeeper_Dead_0
       rect:
         serializedVersion: 2
-        x: 4
-        y: 4
-        width: 40
-        height: 38
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c08284456195a37a0800000000000000
-      internalID: -6396702368288200692
+      spriteID: bb719e7d372815f4fb65ec9438738cbd
+      internalID: -457607612
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: FactoryGatekeeper_19
+      name: FactoryGatekeeper_Dead_1
       rect:
         serializedVersion: 2
-        x: 52
-        y: 4
-        width: 40
-        height: 35
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 48
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9bcf8ecc9be0bf110800000000000000
-      internalID: 1295645508968709305
+      spriteID: f9d375d0e5c269847bd5d3ac5df068c4
+      internalID: -1263298285
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: FactoryGatekeeper_20
+      name: FactoryGatekeeper_Dead_2
       rect:
         serializedVersion: 2
-        x: 100
-        y: 4
-        width: 40
-        height: 32
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 326f4f4e13bbbb5e0800000000000000
-      internalID: -1892713395410110941
+      spriteID: a9d919cd57f3b214cb2586c204555795
+      internalID: 92283739
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: FactoryGatekeeper_21
+      name: FactoryGatekeeper_Dead_3
       rect:
         serializedVersion: 2
-        x: 150
-        y: 4
-        width: 36
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 144
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4085065a40f828af0800000000000000
-      internalID: -395596567137986556
+      spriteID: 31866bcb5b41c4145adf632416eb217f
+      internalID: -305006958
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: FactoryGatekeeper_22
+      name: FactoryGatekeeper_Dead_4
       rect:
         serializedVersion: 2
-        x: 198
-        y: 4
-        width: 36
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 192
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6afb0871e6f82ef50800000000000000
-      internalID: 6909242481343250342
+      spriteID: 3a3108ebe78b39146827456d7fc3ade7
+      internalID: -843247504
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: FactoryGatekeeper_23
+      name: FactoryGatekeeper_Dead_5
       rect:
         serializedVersion: 2
-        x: 246
-        y: 4
-        width: 36
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 240
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104166664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f035d823bf8467520800000000000000
-      internalID: 2699425270377304847
+      spriteID: 3c591af2feb6a6e4faa0d596b0bfd9dd
+      internalID: -1513676528
       vertices: []
       indices: 
       edges: []
@@ -700,7 +700,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 18e9a2ce611e06e46b9455ad8ff83e67
     internalID: 0
     vertices: []
     indices: 
@@ -710,30 +710,30 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      FactoryGatekeeper_0: 5364378276737023063
-      FactoryGatekeeper_1: 8555660678363212310
-      FactoryGatekeeper_10: -4843251706401323904
-      FactoryGatekeeper_11: 8297266524080738317
-      FactoryGatekeeper_12: -5102982885834007934
-      FactoryGatekeeper_13: -7494586233263538403
-      FactoryGatekeeper_14: 9152698669689247143
-      FactoryGatekeeper_15: 5106511876000634702
-      FactoryGatekeeper_16: -7571287182997265374
-      FactoryGatekeeper_17: 2593653535416059481
-      FactoryGatekeeper_18: -6396702368288200692
-      FactoryGatekeeper_19: 1295645508968709305
-      FactoryGatekeeper_2: 2821387231572675413
-      FactoryGatekeeper_20: -1892713395410110941
-      FactoryGatekeeper_21: -395596567137986556
-      FactoryGatekeeper_22: 6909242481343250342
-      FactoryGatekeeper_23: 2699425270377304847
-      FactoryGatekeeper_3: -6051751471097001448
-      FactoryGatekeeper_4: 7007371631918692838
-      FactoryGatekeeper_5: 3870570200858964969
-      FactoryGatekeeper_6: 1506721148164294169
-      FactoryGatekeeper_7: -3636624373409484183
-      FactoryGatekeeper_8: 7834028034695174062
-      FactoryGatekeeper_9: 8005941634234317195
+      FactoryGatekeeper_Attack_0: -380576068
+      FactoryGatekeeper_Attack_1: -790114053
+      FactoryGatekeeper_Attack_2: 2122716204
+      FactoryGatekeeper_Attack_3: 1665898656
+      FactoryGatekeeper_Attack_4: -18181721
+      FactoryGatekeeper_Attack_5: 656646389
+      FactoryGatekeeper_Dead_0: -457607612
+      FactoryGatekeeper_Dead_1: -1263298285
+      FactoryGatekeeper_Dead_2: 92283739
+      FactoryGatekeeper_Dead_3: -305006958
+      FactoryGatekeeper_Dead_4: -843247504
+      FactoryGatekeeper_Dead_5: -1513676528
+      FactoryGatekeeper_Hurt_0: -498453622
+      FactoryGatekeeper_Hurt_1: 902685583
+      FactoryGatekeeper_Hurt_2: 408433123
+      FactoryGatekeeper_Hurt_3: 1007634404
+      FactoryGatekeeper_Hurt_4: -2034690482
+      FactoryGatekeeper_Hurt_5: -1667570106
+      FactoryGatekeeper_Idle_0: 2026995406
+      FactoryGatekeeper_Idle_1: 721317230
+      FactoryGatekeeper_Idle_2: 112761211
+      FactoryGatekeeper_Idle_3: 2082707892
+      FactoryGatekeeper_Idle_4: 861506063
+      FactoryGatekeeper_Idle_5: -1360400467
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

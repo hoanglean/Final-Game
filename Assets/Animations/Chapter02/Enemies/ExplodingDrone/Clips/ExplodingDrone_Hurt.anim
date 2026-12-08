@@ -81,4 +81,11 @@ AnimationClip:
   m_EulerEditorCurves: []
   m_HasGenericRootTransform: 0
   m_HasMotionFloatCurves: 0
-  m_Events: []
+  m_Events:
+  - time: 0.071428575
+    functionName: PlayAnimationSound
+    data: 
+    objectReferenceParameter: {fileID: 8300000, guid: 9fee45e2451242f41a72b5394af87adb, type: 3}
+    floatParameter: 0
+    intParameter: 0
+    messageOptions: 0
